@@ -8,15 +8,15 @@
 
 [下载 Android APK](https://github.com/lzk2211/microkunkun/releases/latest) · [快速开始](#快速开始) · [从源码构建](#从源码构建)
 
-<img src="docs/screenshots/cockpit.png" alt="横屏驾驶舱，包含相机示意画面、ToF、双摇杆和快捷动作" width="920">
-
 </div>
+
+![横屏驾驶舱，包含相机示意画面、ToF、双摇杆和快捷动作](./cockpit.png)
 
 ## 车库与驾驶舱
 
 | 工作台 | 头部控制 |
 | --- | --- |
-| <img src="docs/screenshots/workbench.png" alt="工作台中的 3D 小鸭和板端状态" width="480"> | <img src="docs/screenshots/head-control.png" alt="头部模式中的转头最大幅度和四向目标角度" width="480"> |
+| ![工作台中的 3D 小鸭和板端状态](./workbench.png) | ![头部模式中的转头最大幅度和四向目标角度](./head-control.png) |
 | 查看关节、IMU 与传感器。在连接设备时读取主板状态。 | 用百分比设置满推范围。四向角度表示指令上限，实机角度由舵机回读。 |
 
 截图来自 0.5.4 的离线演示。相机是示意画面，动作和姿态用于预览界面。
@@ -34,13 +34,13 @@
 1. 在 Android 9 或更新版本上安装 [Releases 中的 APK](https://github.com/lzk2211/microkunkun/releases/latest)。
 2. 只想体验界面时，直接进入驾驶舱。按 START 回 HOME，锁定后再按 START 解锁。
 3. 使用真机时，让手机与 Zero 3W 网络互通。打开「连接小鸭」，填写机器人的地址、SSH 用户名、端口和登录密码。若提示新指纹，核对设备身份后再信任。
-4. 首次使用实机功能时，按[板端部署说明](control/README.md)确认手机接口版本。相机、ToF、通话和扩展动作依赖相应板端服务及外设。
+4. 首次使用实机功能时，下载并解压[完整源码](./microkunkun-0.5.4-source.zip)，查看其中的 `control/README.md`。相机、ToF、通话和扩展动作依赖相应板端服务及外设。
 
 测试配置为 Microduck-kissqy R3、Radxa ZERO 3W、HD1910 舵机和 `control.130-local` 手机接口层。原生运动由项目配套的 `robotd` 提供。
 
 ## 从源码构建
 
-使用 JDK 17 或 21、Android SDK 35。Android Studio 打开 `android/`，默认调试包可用于本机安装。
+先下载并解压 [完整源码](./microkunkun-0.5.4-source.zip)。使用 JDK 17 或 21、Android SDK 35。Android Studio 打开 `android/`，默认调试包可用于本机安装。
 
 ```sh
 cd android
